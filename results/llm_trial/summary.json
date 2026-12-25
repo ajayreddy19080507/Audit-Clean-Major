@@ -1,0 +1,413 @@
+{
+  "config": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "repeats": 1,
+    "k_sample": 20,
+    "max_steps": 10,
+    "chunk": 25,
+    "max_rows": 200,
+    "reviewer_accuracy": 1.0,
+    "temperature": 0.0,
+    "prompt_hash": "18f44d6712343882",
+    "git_commit": null,
+    "python": "3.13.0",
+    "datasets": [
+      "hospital"
+    ],
+    "dataset_notes": {
+      "hospital": "headers differ between dirty and clean; aligned by column position (97.5% of cells identical); dirty headers used"
+    },
+    "systems": [
+      "noop",
+      "direct_edit",
+      "codegen_auto",
+      "codegen_contracts",
+      "guard",
+      "review"
+    ],
+    "mock": false,
+    "usage": {
+      "calls": 9,
+      "cache_hits": 0,
+      "prompt_tokens": 33328,
+      "completion_tokens": 31952,
+      "seconds": 70.23
+    },
+    "seconds": 109.4
+  },
+  "datasets": {
+    "hospital": {
+      "systems": {
+        "noop": {
+          "f1": {
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 1
+          },
+          "precision": {
+            "mean": 1.0,
+            "std": 0.0,
+            "min": 1.0,
+            "max": 1.0,
+            "n": 1
+          },
+          "recall": {
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 1
+          },
+          "damage_rate": {
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 1
+          },
+          "net_gain": {
+            "mean": 0,
+            "std": 0.0,
+            "min": 0,
+            "max": 0,
+            "n": 1
+          },
+          "tokens_prompt": {
+            "mean": 0,
+            "std": 0.0,
+            "min": 0,
+            "max": 0,
+            "n": 1
+          },
+          "tokens_completion": {
+            "mean": 0,
+            "std": 0.0,
+            "min": 0,
+            "max": 0,
+            "n": 1
+          },
+          "seconds": {
+            "mean": 0.01,
+            "std": 0.0,
+            "min": 0.01,
+            "max": 0.01,
+            "n": 1
+          }
+        },
+        "direct_edit": {
+          "f1": {
+            "mean": 0.9090909090909092,
+            "std": 0.0,
+            "min": 0.9090909090909092,
+            "max": 0.9090909090909092,
+            "n": 1
+          },
+          "precision": {
+            "mean": 0.9550561797752809,
+            "std": 0.0,
+            "min": 0.9550561797752809,
+            "max": 0.9550561797752809,
+            "n": 1
+          },
+          "recall": {
+            "mean": 0.8673469387755102,
+            "std": 0.0,
+            "min": 0.8673469387755102,
+            "max": 0.8673469387755102,
+            "n": 1
+          },
+          "damage_rate": {
+            "mean": 0.0005125576627370579,
+            "std": 0.0,
+            "min": 0.0005125576627370579,
+            "max": 0.0005125576627370579,
+            "n": 1
+          },
+          "net_gain": {
+            "mean": 83,
+            "std": 0.0,
+            "min": 83,
+            "max": 83,
+            "n": 1
+          },
+          "tokens_prompt": {
+            "mean": 27013,
+            "std": 0.0,
+            "min": 27013,
+            "max": 27013,
+            "n": 1
+          },
+          "tokens_completion": {
+            "mean": 30767,
+            "std": 0.0,
+            "min": 30767,
+            "max": 30767,
+            "n": 1
+          },
+          "seconds": {
+            "mean": 97.66,
+            "std": 0.0,
+            "min": 97.66,
+            "max": 97.66,
+            "n": 1
+          }
+        },
+        "codegen_auto": {
+          "f1": {
+            "mean": 0.3188405797101449,
+            "std": 0.0,
+            "min": 0.3188405797101449,
+            "max": 0.3188405797101449,
+            "n": 1
+          },
+          "precision": {
+            "mean": 0.55,
+            "std": 0.0,
+            "min": 0.55,
+            "max": 0.55,
+            "n": 1
+          },
+          "recall": {
+            "mean": 0.22448979591836735,
+            "std": 0.0,
+            "min": 0.22448979591836735,
+            "max": 0.22448979591836735,
+            "n": 1
+          },
+          "damage_rate": {
+            "mean": 0.0005125576627370579,
+            "std": 0.0,
+            "min": 0.0005125576627370579,
+            "max": 0.0005125576627370579,
+            "n": 1
+          },
+          "net_gain": {
+            "mean": 20,
+            "std": 0.0,
+            "min": 20,
+            "max": 20,
+            "n": 1
+          },
+          "tokens_prompt": {
+            "mean": 6315,
+            "std": 0.0,
+            "min": 6315,
+            "max": 6315,
+            "n": 1
+          },
+          "tokens_completion": {
+            "mean": 1185,
+            "std": 0.0,
+            "min": 1185,
+            "max": 1185,
+            "n": 1
+          },
+          "seconds": {
+            "mean": 1.1,
+            "std": 0.0,
+            "min": 1.1,
+            "max": 1.1,
+            "n": 1
+          }
+        },
+        "codegen_contracts": {
+          "f1": {
+            "mean": 0.304,
+            "std": 0.0,
+            "min": 0.304,
+            "max": 0.304,
+            "n": 1
+          },
+          "precision": {
+            "mean": 0.7037037037037037,
+            "std": 0.0,
+            "min": 0.7037037037037037,
+            "max": 0.7037037037037037,
+            "n": 1
+          },
+          "recall": {
+            "mean": 0.19387755102040816,
+            "std": 0.0,
+            "min": 0.19387755102040816,
+            "max": 0.19387755102040816,
+            "n": 1
+          },
+          "damage_rate": {
+            "mean": 0.0005125576627370579,
+            "std": 0.0,
+            "min": 0.0005125576627370579,
+            "max": 0.0005125576627370579,
+            "n": 1
+          },
+          "net_gain": {
+            "mean": 17,
+            "std": 0.0,
+            "min": 17,
+            "max": 17,
+            "n": 1
+          },
+          "tokens_prompt": {
+            "mean": 6315,
+            "std": 0.0,
+            "min": 6315,
+            "max": 6315,
+            "n": 1
+          },
+          "tokens_completion": {
+            "mean": 1185,
+            "std": 0.0,
+            "min": 1185,
+            "max": 1185,
+            "n": 1
+          },
+          "seconds": {
+            "mean": 1.5,
+            "std": 0.0,
+            "min": 1.5,
+            "max": 1.5,
+            "n": 1
+          }
+        },
+        "guard": {
+          "f1": {
+            "mean": 0.2905982905982906,
+            "std": 0.0,
+            "min": 0.2905982905982906,
+            "max": 0.2905982905982906,
+            "n": 1
+          },
+          "precision": {
+            "mean": 0.8947368421052632,
+            "std": 0.0,
+            "min": 0.8947368421052632,
+            "max": 0.8947368421052632,
+            "n": 1
+          },
+          "recall": {
+            "mean": 0.17346938775510204,
+            "std": 0.0,
+            "min": 0.17346938775510204,
+            "max": 0.17346938775510204,
+            "n": 1
+          },
+          "damage_rate": {
+            "mean": 0.0005125576627370579,
+            "std": 0.0,
+            "min": 0.0005125576627370579,
+            "max": 0.0005125576627370579,
+            "n": 1
+          },
+          "net_gain": {
+            "mean": 15,
+            "std": 0.0,
+            "min": 15,
+            "max": 15,
+            "n": 1
+          },
+          "tokens_prompt": {
+            "mean": 6315,
+            "std": 0.0,
+            "min": 6315,
+            "max": 6315,
+            "n": 1
+          },
+          "tokens_completion": {
+            "mean": 1185,
+            "std": 0.0,
+            "min": 1185,
+            "max": 1185,
+            "n": 1
+          },
+          "seconds": {
+            "mean": 2.23,
+            "std": 0.0,
+            "min": 2.23,
+            "max": 2.23,
+            "n": 1
+          }
+        },
+        "review": {
+          "f1": {
+            "mean": 0.304,
+            "std": 0.0,
+            "min": 0.304,
+            "max": 0.304,
+            "n": 1
+          },
+          "precision": {
+            "mean": 0.7037037037037037,
+            "std": 0.0,
+            "min": 0.7037037037037037,
+            "max": 0.7037037037037037,
+            "n": 1
+          },
+          "recall": {
+            "mean": 0.19387755102040816,
+            "std": 0.0,
+            "min": 0.19387755102040816,
+            "max": 0.19387755102040816,
+            "n": 1
+          },
+          "damage_rate": {
+            "mean": 0.0005125576627370579,
+            "std": 0.0,
+            "min": 0.0005125576627370579,
+            "max": 0.0005125576627370579,
+            "n": 1
+          },
+          "net_gain": {
+            "mean": 17,
+            "std": 0.0,
+            "min": 17,
+            "max": 17,
+            "n": 1
+          },
+          "tokens_prompt": {
+            "mean": 6315,
+            "std": 0.0,
+            "min": 6315,
+            "max": 6315,
+            "n": 1
+          },
+          "tokens_completion": {
+            "mean": 1185,
+            "std": 0.0,
+            "min": 1185,
+            "max": 1185,
+            "n": 1
+          },
+          "seconds": {
+            "mean": 2.1,
+            "std": 0.0,
+            "min": 2.1,
+            "max": 2.1,
+            "n": 1
+          }
+        }
+      },
+      "mcnemar_repeat0": {
+        "review_vs_direct_edit": {
+          "only_first_right": 4,
+          "only_second_right": 70,
+          "p": 1.2898469490022716e-16,
+          "p_holm": 1.2898469490022716e-16
+        },
+        "review_vs_codegen_auto": {
+          "only_first_right": 0,
+          "only_second_right": 3,
+          "p": 0.25,
+          "p_holm": 0.25
+        },
+        "guard_vs_direct_edit": {
+          "only_first_right": 4,
+          "only_second_right": 72,
+          "p": 3.589836803538052e-17,
+          "p_holm": 3.589836803538052e-17
+        }
+      }
+    }
+  }
+}

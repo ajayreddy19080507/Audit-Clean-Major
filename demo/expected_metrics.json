@@ -1,0 +1,71 @@
+{
+  "quick_operations": [
+    {
+      "operation": "al -> AL",
+      "fixed": 3,
+      "broken": 15
+    },
+    {
+      "operation": "ga -> GA",
+      "fixed": 3,
+      "broken": 2
+    },
+    {
+      "operation": "remove spaces (City only)",
+      "fixed": 6,
+      "broken": 1
+    },
+    {
+      "operation": "N/A -> 0",
+      "fixed": 0,
+      "broken": 5
+    }
+  ],
+  "results": {
+    "Find & Replace (quick, whole sheet)": {
+      "n_cells": 120,
+      "n_errors": 12,
+      "n_correct": 108,
+      "n_changed": 35,
+      "n_correct_repairs": 12,
+      "n_wrong_fixes": 0,
+      "n_unfixed": 0,
+      "n_damaged": 23,
+      "precision": 0.34285714285714286,
+      "recall": 1.0,
+      "f1": 0.5106382978723404,
+      "damage_rate": 0.21296296296296297,
+      "net_gain": -11
+    },
+    "Find & Replace (careful, scoped per column)": {
+      "n_cells": 120,
+      "n_errors": 12,
+      "n_correct": 108,
+      "n_changed": 21,
+      "n_correct_repairs": 12,
+      "n_wrong_fixes": 0,
+      "n_unfixed": 0,
+      "n_damaged": 9,
+      "precision": 0.5714285714285714,
+      "recall": 1.0,
+      "f1": 0.7272727272727273,
+      "damage_rate": 0.08333333333333333,
+      "net_gain": 3
+    },
+    "AuditClean (2 approved, 1 rejected)": {
+      "n_cells": 120,
+      "n_errors": 12,
+      "n_correct": 108,
+      "n_changed": 12,
+      "n_correct_repairs": 12,
+      "n_wrong_fixes": 0,
+      "n_unfixed": 0,
+      "n_damaged": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "damage_rate": 0.0,
+      "net_gain": 12
+    }
+  }
+}

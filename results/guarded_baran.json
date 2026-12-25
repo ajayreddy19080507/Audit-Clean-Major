@@ -1,0 +1,302 @@
+{
+ "beers/0": {
+  "decisions": 24,
+  "edits": 3974,
+  "raw": {
+   "f1": 0.8742802303262956,
+   "precision": 0.9169602415702064,
+   "recall": 0.8353966070609812,
+   "wrong": 330,
+   "damaged": 0
+  },
+  "gate_only": {
+   "f1": 0.09805967035259754,
+   "precision": 0.5452436194895591,
+   "recall": 0.053874369555249886,
+   "wrong": 196,
+   "damaged": 0
+  },
+  "gate_review": {
+   "f1": 0.8875898185361101,
+   "precision": 0.9467394128345025,
+   "recall": 0.8353966070609812,
+   "wrong": 205,
+   "damaged": 0
+  }
+ },
+ "beers/1": {
+  "decisions": 16,
+  "edits": 4330,
+  "raw": {
+   "f1": 0.8911642890013806,
+   "precision": 0.8944572748267898,
+   "recall": 0.8878954607977991,
+   "wrong": 457,
+   "damaged": 0
+  },
+  "gate_only": {
+   "f1": 0.15112665112665113,
+   "precision": 0.494910941475827,
+   "recall": 0.08917927556166896,
+   "wrong": 397,
+   "damaged": 0
+  },
+  "gate_review": {
+   "f1": 0.8958020122585868,
+   "precision": 0.903850641773629,
+   "recall": 0.8878954607977991,
+   "wrong": 412,
+   "damaged": 0
+  }
+ },
+ "beers/2": {
+  "decisions": 16,
+  "edits": 4047,
+  "raw": {
+   "f1": 0.9532643596146987,
+   "precision": 0.9903632320237212,
+   "recall": 0.9188445667125172,
+   "wrong": 39,
+   "damaged": 0
+  },
+  "gate_only": {
+   "f1": 0.20505444832545716,
+   "precision": 0.9881188118811881,
+   "recall": 0.11439706556625401,
+   "wrong": 6,
+   "damaged": 0
+  },
+  "gate_review": {
+   "f1": 0.9548540798094104,
+   "precision": 0.9938011405901315,
+   "recall": 0.9188445667125172,
+   "wrong": 25,
+   "damaged": 0
+  }
+ },
+ "flights/0": {
+  "decisions": 113,
+  "edits": 3601,
+  "raw": {
+   "f1": 0.6191761530336813,
+   "precision": 0.7325742849208553,
+   "recall": 0.5361788617886178,
+   "wrong": 629,
+   "damaged": 334
+  },
+  "gate_only": {
+   "f1": 0.19606452756603437,
+   "precision": 0.7669902912621359,
+   "recall": 0.11239837398373984,
+   "wrong": 100,
+   "damaged": 68
+  },
+  "gate_review": {
+   "f1": 0.6512776200469077,
+   "precision": 0.8292989625903804,
+   "recall": 0.5361788617886178,
+   "wrong": 475,
+   "damaged": 68
+  }
+ },
+ "flights/1": {
+  "decisions": 110,
+  "edits": 3483,
+  "raw": {
+   "f1": 0.7218850410567655,
+   "precision": 0.8708010335917312,
+   "recall": 0.6164634146341463,
+   "wrong": 302,
+   "damaged": 148
+  },
+  "gate_only": {
+   "f1": 0.23991726990692863,
+   "precision": 0.7891156462585034,
+   "recall": 0.14146341463414633,
+   "wrong": 122,
+   "damaged": 64
+  },
+  "gate_review": {
+   "f1": 0.732697185650441,
+   "precision": 0.9029473057457577,
+   "recall": 0.6164634146341463,
+   "wrong": 245,
+   "damaged": 81
+  }
+ },
+ "flights/2": {
+  "decisions": 90,
+  "edits": 2627,
+  "raw": {
+   "f1": 0.6095137140585662,
+   "precision": 0.8755234107346783,
+   "recall": 0.46747967479674796,
+   "wrong": 246,
+   "damaged": 81
+  },
+  "gate_only": {
+   "f1": 0.14344723995493802,
+   "precision": 0.9408866995073891,
+   "recall": 0.07764227642276422,
+   "wrong": 16,
+   "damaged": 8
+  },
+  "gate_review": {
+   "f1": 0.6263481228668942,
+   "precision": 0.9538461538461539,
+   "recall": 0.466260162601626,
+   "wrong": 103,
+   "damaged": 8
+  }
+ },
+ "hospital/0": {
+  "decisions": 2,
+  "edits": 248,
+  "raw": {
+   "f1": 0.6472919418758256,
+   "precision": 0.9879032258064516,
+   "recall": 0.481335952848723,
+   "wrong": 3,
+   "damaged": 0
+  },
+  "gate_only": {
+   "f1": 0.6437086092715232,
+   "precision": 0.9878048780487805,
+   "recall": 0.4774066797642436,
+   "wrong": 3,
+   "damaged": 0
+  },
+  "gate_review": {
+   "f1": 0.6472919418758256,
+   "precision": 0.9879032258064516,
+   "recall": 0.481335952848723,
+   "wrong": 3,
+   "damaged": 0
+  }
+ },
+ "hospital/1": {
+  "decisions": 10,
+  "edits": 294,
+  "raw": {
+   "f1": 0.6326276463262764,
+   "precision": 0.8639455782312925,
+   "recall": 0.49901768172888017,
+   "wrong": 40,
+   "damaged": 0
+  },
+  "gate_only": {
+   "f1": 0.6346396965865992,
+   "precision": 0.8900709219858156,
+   "recall": 0.4931237721021611,
+   "wrong": 31,
+   "damaged": 0
+  },
+  "gate_review": {
+   "f1": 0.6397984886649875,
+   "precision": 0.8912280701754386,
+   "recall": 0.49901768172888017,
+   "wrong": 31,
+   "damaged": 0
+  }
+ },
+ "hospital/2": {
+  "decisions": 2,
+  "edits": 282,
+  "raw": {
+   "f1": 0.6776232616940582,
+   "precision": 0.950354609929078,
+   "recall": 0.5265225933202358,
+   "wrong": 14,
+   "damaged": 0
+  },
+  "gate_only": {
+   "f1": 0.6742712294043092,
+   "precision": 0.95,
+   "recall": 0.5225933202357563,
+   "wrong": 14,
+   "damaged": 0
+  },
+  "gate_review": {
+   "f1": 0.6776232616940582,
+   "precision": 0.950354609929078,
+   "recall": 0.5265225933202358,
+   "wrong": 14,
+   "damaged": 0
+  }
+ },
+ "synthetic/0": {
+  "decisions": 94,
+  "edits": 217,
+  "raw": {
+   "f1": 0.5735567970204842,
+   "precision": 0.7096774193548387,
+   "recall": 0.48125,
+   "wrong": 60,
+   "damaged": 3
+  },
+  "gate_only": {
+   "f1": 0.5507900677200903,
+   "precision": 0.991869918699187,
+   "recall": 0.38125,
+   "wrong": 1,
+   "damaged": 0
+  },
+  "gate_review": {
+   "f1": 0.6484210526315789,
+   "precision": 0.9935483870967742,
+   "recall": 0.48125,
+   "wrong": 1,
+   "damaged": 0
+  }
+ },
+ "synthetic/1": {
+  "decisions": 80,
+  "edits": 208,
+  "raw": {
+   "f1": 0.5416666666666667,
+   "precision": 0.6875,
+   "recall": 0.446875,
+   "wrong": 63,
+   "damaged": 2
+  },
+  "gate_only": {
+   "f1": 0.38839285714285715,
+   "precision": 0.6796875,
+   "recall": 0.271875,
+   "wrong": 41,
+   "damaged": 0
+  },
+  "gate_review": {
+   "f1": 0.5674603174603174,
+   "precision": 0.7771739130434783,
+   "recall": 0.446875,
+   "wrong": 41,
+   "damaged": 0
+  }
+ },
+ "synthetic/2": {
+  "decisions": 80,
+  "edits": 209,
+  "raw": {
+   "f1": 0.6427221172022685,
+   "precision": 0.8133971291866029,
+   "recall": 0.53125,
+   "wrong": 37,
+   "damaged": 2
+  },
+  "gate_only": {
+   "f1": 0.47216035634743875,
+   "precision": 0.8217054263565892,
+   "recall": 0.33125,
+   "wrong": 23,
+   "damaged": 0
+  },
+  "gate_review": {
+   "f1": 0.6627680311890838,
+   "precision": 0.8808290155440415,
+   "recall": 0.53125,
+   "wrong": 23,
+   "damaged": 0
+  }
+ }
+}

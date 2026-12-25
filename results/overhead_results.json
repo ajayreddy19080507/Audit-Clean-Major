@@ -1,0 +1,38 @@
+{
+  "python": "3.12.3",
+  "machine": "x86_64",
+  "cpus": 1,
+  "rows": {
+    "1000": {
+      "cells": 8000,
+      "cells_changed": 67,
+      "dry_run_ms": 0.7,
+      "guardrails_ms": 1.9,
+      "digest_ms": 0.8,
+      "commit_ms": 1.9,
+      "revert_ms": 4.1,
+      "sandbox_dry_run_ms": 26.1
+    },
+    "10000": {
+      "cells": 80000,
+      "cells_changed": 598,
+      "dry_run_ms": 8.1,
+      "guardrails_ms": 23.5,
+      "digest_ms": 8.8,
+      "commit_ms": 23.3,
+      "revert_ms": 48.0,
+      "sandbox_dry_run_ms": 56.0
+    },
+    "100000": {
+      "cells": 800000,
+      "cells_changed": 6004,
+      "dry_run_ms": 118.1,
+      "guardrails_ms": 337.8,
+      "digest_ms": 93.5,
+      "commit_ms": 352.5,
+      "revert_ms": 589.1,
+      "sandbox_dry_run_ms": 378.2
+    }
+  },
+  "ledger_verify_1000_entries_ms": 4.4
+}

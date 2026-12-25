@@ -1,0 +1,59 @@
+{
+  "python": "3.12.3",
+  "seconds": 20.4,
+  "e1_rollback": {
+    "histories": 10000,
+    "steps_committed": 55041,
+    "reverts": 20199,
+    "fidelity_failures": 0,
+    "history_rewrites": 0,
+    "ledger_failures": 0
+  },
+  "e2_ledger_attacks": {
+    "modify_payload": {
+      "trials": 1500,
+      "detected_plain": 1500,
+      "detected_anchored": 1500
+    },
+    "modify_actor": {
+      "trials": 1500,
+      "detected_plain": 1500,
+      "detected_anchored": 1500
+    },
+    "modify_timestamp": {
+      "trials": 1500,
+      "detected_plain": 1500,
+      "detected_anchored": 1500
+    },
+    "delete_middle": {
+      "trials": 1500,
+      "detected_plain": 1500,
+      "detected_anchored": 1500
+    },
+    "delete_first": {
+      "trials": 1500,
+      "detected_plain": 1500,
+      "detected_anchored": 1500
+    },
+    "reorder_swap": {
+      "trials": 1500,
+      "detected_plain": 1500,
+      "detected_anchored": 1500
+    },
+    "insert_forged": {
+      "trials": 1500,
+      "detected_plain": 1500,
+      "detected_anchored": 1500
+    },
+    "truncate_tail": {
+      "trials": 1500,
+      "detected_plain": 0,
+      "detected_anchored": 1500
+    },
+    "rewrite_forward": {
+      "trials": 1500,
+      "detected_plain": 0,
+      "detected_anchored": 1500
+    }
+  }
+}

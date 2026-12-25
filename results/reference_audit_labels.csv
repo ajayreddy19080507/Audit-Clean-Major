@@ -1,0 +1,55 @@
+no,table,row_index,column_index,old,new,times_in_3_runs,reader_1,reader_2,settled
+1,beers,1499,9,Northamtpon,Northampton,3,Better,Better,Better
+2,beers,1650,9,Bucryus,Bucyrus,3,Better,Better,Better
+3,beers,1651,9,Bucryus,Bucyrus,3,Better,Better,Better
+4,beers,1652,9,Bucryus,Bucyrus,3,Better,Better,Better
+5,beers,1653,9,Bucryus,Bucyrus,3,Better,Better,Better
+6,beers,1654,9,Bucryus,Bucyrus,3,Better,Better,Better
+7,beers,1655,9,Bucryus,Bucyrus,3,Better,Better,Better
+8,beers,1656,9,Bucryus,Bucyrus,3,Better,Better,Better
+9,beers,1657,9,Bucryus,Bucyrus,3,Better,Better,Better
+10,beers,853,3,,Scottish Ale,3,Better,Better,Better
+11,beers,866,3,,Märzen / Oktoberfest,3,Better,Better,Better
+12,beers,315,5,,N/A,1,Same meaning,Same meaning,Same meaning
+13,beers,316,5,,N/A,1,Same meaning,Same meaning,Same meaning
+14,beers,317,5,,N/A,1,Same meaning,Same meaning,Same meaning
+15,beers,318,5,,N/A,1,Same meaning,Same meaning,Same meaning
+16,beers,373,5,0.07,0.070,2,Same meaning,Same meaning,Same meaning
+17,beers,374,5,0.06,0.060,2,Same meaning,Same meaning,Same meaning
+18,beers,541,5,,0.046,1,Not sure,Not sure,Worse
+19,beers,723,5,,0.06,1,Not sure,Not sure,Worse
+20,beers,723,5,,N/A,1,Not sure,Same meaning,Same meaning
+21,beers,924,5,,0.065,1,Not sure,Not sure,Not sure
+22,beers,1167,5,,N/A,1,Same meaning,Same meaning,Same meaning
+23,beers,1168,5,,N/A,1,Same meaning,Same meaning,Same meaning
+24,beers,1169,5,,N/A,1,Same meaning,Same meaning,Same meaning
+25,beers,1170,5,,N/A,1,Same meaning,Same meaning,Same meaning
+26,beers,1171,5,,N/A,1,Same meaning,Same meaning,Same meaning
+27,beers,1172,5,,N/A,1,Same meaning,Same meaning,Same meaning
+28,beers,1173,5,,N/A,1,Same meaning,Same meaning,Same meaning
+29,beers,286,10,MA,MI,3,Better,Better,Better
+30,beers,1149,10,TX,TN,1,Better,Worse,Worse
+31,flights,1652,3,11:45 a.m.,11/30 11:45 a.m.,3,Better,Worse,Worse
+32,flights,1654,3,10:40 a.m.,11/30 10:40 a.m.,3,Better,Worse,Worse
+33,flights,1656,3,10:40 a.m.,11/30 10:40 a.m.,3,Better,Worse,Worse
+34,flights,1658,3,8:35 a.m.,11/30 8:35 a.m.,3,Better,Worse,Worse
+35,flights,1659,3,3:35 p.m.,11/30 3:35 p.m.,3,Better,Worse,Worse
+36,flights,334,5,6:40 a.m.,6:40 p.m.,3,Worse,Worse,Worse
+37,flights,1650,5,5:50 a.m.,11/30 5:50 a.m.,3,Worse,Worse,Worse
+38,flights,1652,5,2:00 p.m.,11/30 2:00 p.m.,3,Better,Worse,Worse
+39,flights,1654,5,12:55 p.m.,11/30 12:55 p.m.,3,Better,Worse,Worse
+40,flights,1655,5,5:11 a.m.,12/1 5:11 a.m.,3,Better,Worse,Worse
+41,flights,1656,5,2:45 p.m.,11/30 2:45 p.m.,3,Better,Worse,Worse
+42,flights,1658,5,10:40 a.m.,11/30 10:40 a.m.,3,Better,Worse,Worse
+43,flights,1659,5,4:00 p.m.,11/30 4:00 p.m.,3,Better,Worse,Worse
+44,flights,49,6,11:12 a.m.,11:12 p.m.,1,Worse,Worse,Worse
+45,flights,2374,6,6:19 a.m.,6:19 p.m.,1,Worse,Worse,Worse
+46,hospital,5,16,surgery patients needing hair removed from the surgical area before surgery who had hair removed using a safer method (electric clippers or hair removal cream c not a razor),surgery patients needing hair removed from the surgical area before surgery who had hair removed using a safer method (electric clippers or hair removal cream - not a razor),1,Better,Better,Better
+47,hospital,5,16,surgery patients needing hair removed from the surgical area before surgery who had hair removed using a safer method (electric clippers or hair removal cream c not a razor),surgery patients needing hair removed from the surgical area before surgery who had hair removed using a safer method (electric clippers or hair removal cream not a razor),2,Not sure,Better,Better
+48,hospital,113,16,surgery patients who were given the  right kind  of antibiotic to help prevent infection,surgery patients who were given the right kind of antibiotic to help prevent infection,1,Better,Better,Better
+49,hospital,118,16,patients who got treatment  at the right time (within 24 hours before or after their surgery) to help prevent blood clots after certain types of surgery,patients who got treatment at the right time (within 24 hours before or after their surgery) to help prevent blood clots after certain types of surgery,1,Better,Better,Better
+50,hospital,444,16,surgery patients who were given the  right kind  of antibiotic to help prevent infection,surgery patients who were given the right kind of antibiotic to help prevent infection,1,Better,Better,Better
+51,hospital,449,16,patients who got treatment  at the right time (within 24 hours before or after their surgery) to help prevent blood clots after certain types of surgery,patients who got treatment at the right time (within 24 hours before or after their surgery) to help prevent blood clots after certain types of surgery,1,Better,Better,Better
+52,hospital,560,16,surgery patients who were given the  right kind  of antibiotic to help prevent infection,surgery patients who were given the right kind of antibiotic to help prevent infection,1,Better,Better,Better
+53,hospital,565,16,patients who got treatment  at the right time (within 24 hours before or after their surgery) to help prevent blood clots after certain types of surgery,patients who got treatment at the right time (within 24 hours before or after their surgery) to help prevent blood clots after certain types of surgery,1,Better,Better,Better
+54,hospital,613,16,surgery patients needing hair removed from the surgical area before surgery who had hair removed using a safer method (electric clippers or hair removal cream c not a razor),surgery patients needing hair removed from the surgical area before surgery who had hair removed using a safer method (electric clippers or hair removal cream not a razor),1,Better,Better,Better

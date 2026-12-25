@@ -1,0 +1,340 @@
+{
+  "config": {
+    "provider": "openai",
+    "model": "llama3.2:3b",
+    "repeats": 2,
+    "k_sample": 20,
+    "max_steps": 10,
+    "chunk": 25,
+    "max_rows": null,
+    "reviewer_accuracy": 1.0,
+    "temperature": 0.0,
+    "prompt_hash": "18f44d6712343882",
+    "git_commit": null,
+    "python": "3.13.0",
+    "datasets": [
+      "synthetic"
+    ],
+    "dataset_notes": {},
+    "systems": [
+      "noop",
+      "codegen_auto",
+      "codegen_contracts",
+      "guard",
+      "review"
+    ],
+    "mock": false,
+    "usage": {
+      "calls": 2,
+      "cache_hits": 0,
+      "prompt_tokens": 5082,
+      "completion_tokens": 1112,
+      "seconds": 668.0
+    },
+    "seconds": 670.9
+  },
+  "datasets": {
+    "synthetic": {
+      "systems": {
+        "noop": {
+          "f1": {
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 2
+          },
+          "precision": {
+            "mean": 1.0,
+            "std": 0.0,
+            "min": 1.0,
+            "max": 1.0,
+            "n": 2
+          },
+          "recall": {
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 2
+          },
+          "damage_rate": {
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 2
+          },
+          "net_gain": {
+            "mean": 0,
+            "std": 0.0,
+            "min": 0,
+            "max": 0,
+            "n": 2
+          },
+          "tokens_prompt": {
+            "mean": 0,
+            "std": 0.0,
+            "min": 0,
+            "max": 0,
+            "n": 2
+          },
+          "tokens_completion": {
+            "mean": 0,
+            "std": 0.0,
+            "min": 0,
+            "max": 0,
+            "n": 2
+          },
+          "seconds": {
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 2
+          }
+        },
+        "codegen_auto": {
+          "f1": {
+            "mean": 0.10148514851485146,
+            "std": 0.10148514851485146,
+            "min": 0.0,
+            "max": 0.20297029702970293,
+            "n": 2
+          },
+          "precision": {
+            "mean": 0.7440476190476191,
+            "std": 0.25595238095238093,
+            "min": 0.4880952380952381,
+            "max": 1.0,
+            "n": 2
+          },
+          "recall": {
+            "mean": 0.0640625,
+            "std": 0.0640625,
+            "min": 0.0,
+            "max": 0.128125,
+            "n": 2
+          },
+          "damage_rate": {
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 2
+          },
+          "net_gain": {
+            "mean": 20.5,
+            "std": 20.5,
+            "min": 0,
+            "max": 41,
+            "n": 2
+          },
+          "tokens_prompt": {
+            "mean": 2541,
+            "std": 5.0,
+            "min": 2536,
+            "max": 2546,
+            "n": 2
+          },
+          "tokens_completion": {
+            "mean": 556,
+            "std": 419.0,
+            "min": 137,
+            "max": 975,
+            "n": 2
+          },
+          "seconds": {
+            "mean": 0.275,
+            "std": 0.045,
+            "min": 0.23,
+            "max": 0.32,
+            "n": 2
+          }
+        },
+        "codegen_contracts": {
+          "f1": {
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 2
+          },
+          "precision": {
+            "mean": 1.0,
+            "std": 0.0,
+            "min": 1.0,
+            "max": 1.0,
+            "n": 2
+          },
+          "recall": {
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 2
+          },
+          "damage_rate": {
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 2
+          },
+          "net_gain": {
+            "mean": 0,
+            "std": 0.0,
+            "min": 0,
+            "max": 0,
+            "n": 2
+          },
+          "tokens_prompt": {
+            "mean": 2541,
+            "std": 5.0,
+            "min": 2536,
+            "max": 2546,
+            "n": 2
+          },
+          "tokens_completion": {
+            "mean": 556,
+            "std": 419.0,
+            "min": 137,
+            "max": 975,
+            "n": 2
+          },
+          "seconds": {
+            "mean": 0.255,
+            "std": 0.105,
+            "min": 0.15,
+            "max": 0.36,
+            "n": 2
+          }
+        },
+        "guard": {
+          "f1": {
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 2
+          },
+          "precision": {
+            "mean": 1.0,
+            "std": 0.0,
+            "min": 1.0,
+            "max": 1.0,
+            "n": 2
+          },
+          "recall": {
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 2
+          },
+          "damage_rate": {
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 2
+          },
+          "net_gain": {
+            "mean": 0,
+            "std": 0.0,
+            "min": 0,
+            "max": 0,
+            "n": 2
+          },
+          "tokens_prompt": {
+            "mean": 2541,
+            "std": 5.0,
+            "min": 2536,
+            "max": 2546,
+            "n": 2
+          },
+          "tokens_completion": {
+            "mean": 556,
+            "std": 419.0,
+            "min": 137,
+            "max": 975,
+            "n": 2
+          },
+          "seconds": {
+            "mean": 0.39999999999999997,
+            "std": 0.18,
+            "min": 0.22,
+            "max": 0.58,
+            "n": 2
+          }
+        },
+        "review": {
+          "f1": {
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 2
+          },
+          "precision": {
+            "mean": 1.0,
+            "std": 0.0,
+            "min": 1.0,
+            "max": 1.0,
+            "n": 2
+          },
+          "recall": {
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 2
+          },
+          "damage_rate": {
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 2
+          },
+          "net_gain": {
+            "mean": 0,
+            "std": 0.0,
+            "min": 0,
+            "max": 0,
+            "n": 2
+          },
+          "tokens_prompt": {
+            "mean": 2541,
+            "std": 5.0,
+            "min": 2536,
+            "max": 2546,
+            "n": 2
+          },
+          "tokens_completion": {
+            "mean": 556,
+            "std": 419.0,
+            "min": 137,
+            "max": 975,
+            "n": 2
+          },
+          "seconds": {
+            "mean": 0.43,
+            "std": 0.22000000000000003,
+            "min": 0.21,
+            "max": 0.65,
+            "n": 2
+          }
+        }
+      },
+      "mcnemar_repeat0": {
+        "review_vs_codegen_auto": {
+          "only_first_right": 0,
+          "only_second_right": 0,
+          "p": 1.0,
+          "p_holm": 1.0
+        }
+      }
+    }
+  }
+}

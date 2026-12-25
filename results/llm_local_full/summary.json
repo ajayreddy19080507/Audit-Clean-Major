@@ -1,0 +1,1252 @@
+{
+  "config": {
+    "provider": "openai",
+    "model": "llama3.2:3b",
+    "repeats": 5,
+    "k_sample": 20,
+    "max_steps": 10,
+    "chunk": 25,
+    "max_rows": null,
+    "reviewer_accuracy": 1.0,
+    "temperature": 0.0,
+    "prompt_hash": "18f44d6712343882",
+    "git_commit": null,
+    "python": "3.13.0",
+    "datasets": [
+      "synthetic",
+      "flights",
+      "beers",
+      "hospital"
+    ],
+    "dataset_notes": {
+      "beers": "headers differ between dirty and clean; aligned by column position (83.5% of cells identical); dirty headers used",
+      "hospital": "headers differ between dirty and clean; aligned by column position (97.5% of cells identical); dirty headers used"
+    },
+    "systems": [
+      "noop",
+      "codegen_auto",
+      "codegen_contracts",
+      "guard",
+      "review"
+    ],
+    "mock": false,
+    "usage": {
+      "calls": 14,
+      "cache_hits": 6,
+      "prompt_tokens": 48337,
+      "completion_tokens": 37193,
+      "seconds": 12073.64
+    },
+    "seconds": 12104.9
+  },
+  "datasets": {
+    "synthetic": {
+      "systems": {
+        "noop": {
+          "f1": {
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 5
+          },
+          "precision": {
+            "mean": 1.0,
+            "std": 0.0,
+            "min": 1.0,
+            "max": 1.0,
+            "n": 5
+          },
+          "recall": {
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 5
+          },
+          "damage_rate": {
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 5
+          },
+          "net_gain": {
+            "mean": 0,
+            "std": 0.0,
+            "min": 0,
+            "max": 0,
+            "n": 5
+          },
+          "tokens_prompt": {
+            "mean": 0,
+            "std": 0.0,
+            "min": 0,
+            "max": 0,
+            "n": 5
+          },
+          "tokens_completion": {
+            "mean": 0,
+            "std": 0.0,
+            "min": 0,
+            "max": 0,
+            "n": 5
+          },
+          "seconds": {
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 5
+          }
+        },
+        "codegen_auto": {
+          "f1": {
+            "mean": 0.06077210094896729,
+            "std": 0.08112895194734278,
+            "min": 0.0,
+            "max": 0.20297029702970293,
+            "n": 5
+          },
+          "precision": {
+            "mean": 0.8976190476190476,
+            "std": 0.20476190476190476,
+            "min": 0.4880952380952381,
+            "max": 1.0,
+            "n": 5
+          },
+          "recall": {
+            "mean": 0.03625,
+            "std": 0.050334816479252205,
+            "min": 0.0,
+            "max": 0.128125,
+            "n": 5
+          },
+          "damage_rate": {
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 5
+          },
+          "net_gain": {
+            "mean": 11.6,
+            "std": 16.107141273360707,
+            "min": 0,
+            "max": 41,
+            "n": 5
+          },
+          "tokens_prompt": {
+            "mean": 2544,
+            "std": 7.720103626247513,
+            "min": 2536,
+            "max": 2558,
+            "n": 5
+          },
+          "tokens_completion": {
+            "mean": 708.6,
+            "std": 416.0142305258319,
+            "min": 137,
+            "max": 1269,
+            "n": 5
+          },
+          "seconds": {
+            "mean": 0.14200000000000002,
+            "std": 0.020396078054371138,
+            "min": 0.12,
+            "max": 0.18,
+            "n": 5
+          }
+        },
+        "codegen_contracts": {
+          "f1": {
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 5
+          },
+          "precision": {
+            "mean": 1.0,
+            "std": 0.0,
+            "min": 1.0,
+            "max": 1.0,
+            "n": 5
+          },
+          "recall": {
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 5
+          },
+          "damage_rate": {
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 5
+          },
+          "net_gain": {
+            "mean": 0,
+            "std": 0.0,
+            "min": 0,
+            "max": 0,
+            "n": 5
+          },
+          "tokens_prompt": {
+            "mean": 2544,
+            "std": 7.720103626247513,
+            "min": 2536,
+            "max": 2558,
+            "n": 5
+          },
+          "tokens_completion": {
+            "mean": 708.6,
+            "std": 416.0142305258319,
+            "min": 137,
+            "max": 1269,
+            "n": 5
+          },
+          "seconds": {
+            "mean": 0.23,
+            "std": 0.10237187113655782,
+            "min": 0.11,
+            "max": 0.4,
+            "n": 5
+          }
+        },
+        "guard": {
+          "f1": {
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 5
+          },
+          "precision": {
+            "mean": 1.0,
+            "std": 0.0,
+            "min": 1.0,
+            "max": 1.0,
+            "n": 5
+          },
+          "recall": {
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 5
+          },
+          "damage_rate": {
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 5
+          },
+          "net_gain": {
+            "mean": 0,
+            "std": 0.0,
+            "min": 0,
+            "max": 0,
+            "n": 5
+          },
+          "tokens_prompt": {
+            "mean": 2544,
+            "std": 7.720103626247513,
+            "min": 2536,
+            "max": 2558,
+            "n": 5
+          },
+          "tokens_completion": {
+            "mean": 708.6,
+            "std": 416.0142305258319,
+            "min": 137,
+            "max": 1269,
+            "n": 5
+          },
+          "seconds": {
+            "mean": 0.35000000000000003,
+            "std": 0.1812181006411887,
+            "min": 0.11,
+            "max": 0.55,
+            "n": 5
+          }
+        },
+        "review": {
+          "f1": {
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 5
+          },
+          "precision": {
+            "mean": 1.0,
+            "std": 0.0,
+            "min": 1.0,
+            "max": 1.0,
+            "n": 5
+          },
+          "recall": {
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 5
+          },
+          "damage_rate": {
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 5
+          },
+          "net_gain": {
+            "mean": 0,
+            "std": 0.0,
+            "min": 0,
+            "max": 0,
+            "n": 5
+          },
+          "tokens_prompt": {
+            "mean": 2544,
+            "std": 7.720103626247513,
+            "min": 2536,
+            "max": 2558,
+            "n": 5
+          },
+          "tokens_completion": {
+            "mean": 708.6,
+            "std": 416.0142305258319,
+            "min": 137,
+            "max": 1269,
+            "n": 5
+          },
+          "seconds": {
+            "mean": 0.356,
+            "std": 0.1682379267585047,
+            "min": 0.15,
+            "max": 0.58,
+            "n": 5
+          }
+        }
+      },
+      "mcnemar_repeat0": {
+        "review_vs_codegen_auto": {
+          "only_first_right": 0,
+          "only_second_right": 0,
+          "p": 1.0,
+          "p_holm": 1.0
+        }
+      }
+    },
+    "flights": {
+      "systems": {
+        "noop": {
+          "f1": {
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 5
+          },
+          "precision": {
+            "mean": 1.0,
+            "std": 0.0,
+            "min": 1.0,
+            "max": 1.0,
+            "n": 5
+          },
+          "recall": {
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 5
+          },
+          "damage_rate": {
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 5
+          },
+          "net_gain": {
+            "mean": 0,
+            "std": 0.0,
+            "min": 0,
+            "max": 0,
+            "n": 5
+          },
+          "tokens_prompt": {
+            "mean": 0,
+            "std": 0.0,
+            "min": 0,
+            "max": 0,
+            "n": 5
+          },
+          "tokens_completion": {
+            "mean": 0,
+            "std": 0.0,
+            "min": 0,
+            "max": 0,
+            "n": 5
+          },
+          "seconds": {
+            "mean": 0.028,
+            "std": 0.036000000000000004,
+            "min": 0.01,
+            "max": 0.1,
+            "n": 5
+          }
+        },
+        "codegen_auto": {
+          "f1": {
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 5
+          },
+          "precision": {
+            "mean": 1.0,
+            "std": 0.0,
+            "min": 1.0,
+            "max": 1.0,
+            "n": 5
+          },
+          "recall": {
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 5
+          },
+          "damage_rate": {
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 5
+          },
+          "net_gain": {
+            "mean": 0,
+            "std": 0.0,
+            "min": 0,
+            "max": 0,
+            "n": 5
+          },
+          "tokens_prompt": {
+            "mean": 1964.6,
+            "std": 982.3489400411648,
+            "min": 0,
+            "max": 2467,
+            "n": 5
+          },
+          "tokens_completion": {
+            "mean": 1313.2,
+            "std": 966.3039687386159,
+            "min": 0,
+            "max": 3000,
+            "n": 5
+          },
+          "seconds": {
+            "mean": 0.378,
+            "std": 0.5947570932742207,
+            "min": 0.01,
+            "max": 1.56,
+            "n": 5
+          }
+        },
+        "codegen_contracts": {
+          "f1": {
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 5
+          },
+          "precision": {
+            "mean": 1.0,
+            "std": 0.0,
+            "min": 1.0,
+            "max": 1.0,
+            "n": 5
+          },
+          "recall": {
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 5
+          },
+          "damage_rate": {
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 5
+          },
+          "net_gain": {
+            "mean": 0,
+            "std": 0.0,
+            "min": 0,
+            "max": 0,
+            "n": 5
+          },
+          "tokens_prompt": {
+            "mean": 1964.6,
+            "std": 982.3489400411648,
+            "min": 0,
+            "max": 2467,
+            "n": 5
+          },
+          "tokens_completion": {
+            "mean": 1313.2,
+            "std": 966.3039687386159,
+            "min": 0,
+            "max": 3000,
+            "n": 5
+          },
+          "seconds": {
+            "mean": 0.738,
+            "std": 1.264205679468337,
+            "min": 0.01,
+            "max": 3.26,
+            "n": 5
+          }
+        },
+        "guard": {
+          "f1": {
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 5
+          },
+          "precision": {
+            "mean": 1.0,
+            "std": 0.0,
+            "min": 1.0,
+            "max": 1.0,
+            "n": 5
+          },
+          "recall": {
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 5
+          },
+          "damage_rate": {
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 5
+          },
+          "net_gain": {
+            "mean": 0,
+            "std": 0.0,
+            "min": 0,
+            "max": 0,
+            "n": 5
+          },
+          "tokens_prompt": {
+            "mean": 1964.6,
+            "std": 982.3489400411648,
+            "min": 0,
+            "max": 2467,
+            "n": 5
+          },
+          "tokens_completion": {
+            "mean": 1313.2,
+            "std": 966.3039687386159,
+            "min": 0,
+            "max": 3000,
+            "n": 5
+          },
+          "seconds": {
+            "mean": 1.4000000000000001,
+            "std": 2.4208593515526675,
+            "min": 0.01,
+            "max": 6.23,
+            "n": 5
+          }
+        },
+        "review": {
+          "f1": {
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 5
+          },
+          "precision": {
+            "mean": 1.0,
+            "std": 0.0,
+            "min": 1.0,
+            "max": 1.0,
+            "n": 5
+          },
+          "recall": {
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 5
+          },
+          "damage_rate": {
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 5
+          },
+          "net_gain": {
+            "mean": 0,
+            "std": 0.0,
+            "min": 0,
+            "max": 0,
+            "n": 5
+          },
+          "tokens_prompt": {
+            "mean": 1964.6,
+            "std": 982.3489400411648,
+            "min": 0,
+            "max": 2467,
+            "n": 5
+          },
+          "tokens_completion": {
+            "mean": 1313.2,
+            "std": 966.3039687386159,
+            "min": 0,
+            "max": 3000,
+            "n": 5
+          },
+          "seconds": {
+            "mean": 0.772,
+            "std": 1.1664201644347547,
+            "min": 0.01,
+            "max": 3.08,
+            "n": 5
+          }
+        }
+      },
+      "mcnemar_repeat0": {
+        "review_vs_codegen_auto": {
+          "only_first_right": 0,
+          "only_second_right": 0,
+          "p": 1.0,
+          "p_holm": 1.0
+        }
+      }
+    },
+    "beers": {
+      "systems": {
+        "noop": {
+          "f1": {
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 5
+          },
+          "precision": {
+            "mean": 1.0,
+            "std": 0.0,
+            "min": 1.0,
+            "max": 1.0,
+            "n": 5
+          },
+          "recall": {
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 5
+          },
+          "damage_rate": {
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 5
+          },
+          "net_gain": {
+            "mean": 0,
+            "std": 0.0,
+            "min": 0,
+            "max": 0,
+            "n": 5
+          },
+          "tokens_prompt": {
+            "mean": 0,
+            "std": 0.0,
+            "min": 0,
+            "max": 0,
+            "n": 5
+          },
+          "tokens_completion": {
+            "mean": 0,
+            "std": 0.0,
+            "min": 0,
+            "max": 0,
+            "n": 5
+          },
+          "seconds": {
+            "mean": 0.014,
+            "std": 0.004898979485566357,
+            "min": 0.01,
+            "max": 0.02,
+            "n": 5
+          }
+        },
+        "codegen_auto": {
+          "f1": {
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 5
+          },
+          "precision": {
+            "mean": 1.0,
+            "std": 0.0,
+            "min": 1.0,
+            "max": 1.0,
+            "n": 5
+          },
+          "recall": {
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 5
+          },
+          "damage_rate": {
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 5
+          },
+          "net_gain": {
+            "mean": 0,
+            "std": 0.0,
+            "min": 0,
+            "max": 0,
+            "n": 5
+          },
+          "tokens_prompt": {
+            "mean": 3108.8,
+            "std": 9.867117106835208,
+            "min": 3093,
+            "max": 3124,
+            "n": 5
+          },
+          "tokens_completion": {
+            "mean": 2416.8,
+            "std": 1166.4,
+            "min": 84,
+            "max": 3000,
+            "n": 5
+          },
+          "seconds": {
+            "mean": 0.046,
+            "std": 0.06711184694225007,
+            "min": 0.01,
+            "max": 0.18,
+            "n": 5
+          }
+        },
+        "codegen_contracts": {
+          "f1": {
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 5
+          },
+          "precision": {
+            "mean": 1.0,
+            "std": 0.0,
+            "min": 1.0,
+            "max": 1.0,
+            "n": 5
+          },
+          "recall": {
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 5
+          },
+          "damage_rate": {
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 5
+          },
+          "net_gain": {
+            "mean": 0,
+            "std": 0.0,
+            "min": 0,
+            "max": 0,
+            "n": 5
+          },
+          "tokens_prompt": {
+            "mean": 3108.8,
+            "std": 9.867117106835208,
+            "min": 3093,
+            "max": 3124,
+            "n": 5
+          },
+          "tokens_completion": {
+            "mean": 2416.8,
+            "std": 1166.4,
+            "min": 84,
+            "max": 3000,
+            "n": 5
+          },
+          "seconds": {
+            "mean": 0.048,
+            "std": 0.076,
+            "min": 0.01,
+            "max": 0.2,
+            "n": 5
+          }
+        },
+        "guard": {
+          "f1": {
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 5
+          },
+          "precision": {
+            "mean": 1.0,
+            "std": 0.0,
+            "min": 1.0,
+            "max": 1.0,
+            "n": 5
+          },
+          "recall": {
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 5
+          },
+          "damage_rate": {
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 5
+          },
+          "net_gain": {
+            "mean": 0,
+            "std": 0.0,
+            "min": 0,
+            "max": 0,
+            "n": 5
+          },
+          "tokens_prompt": {
+            "mean": 3108.8,
+            "std": 9.867117106835208,
+            "min": 3093,
+            "max": 3124,
+            "n": 5
+          },
+          "tokens_completion": {
+            "mean": 2416.8,
+            "std": 1166.4,
+            "min": 84,
+            "max": 3000,
+            "n": 5
+          },
+          "seconds": {
+            "mean": 0.092,
+            "std": 0.15904716281656833,
+            "min": 0.01,
+            "max": 0.41,
+            "n": 5
+          }
+        },
+        "review": {
+          "f1": {
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 5
+          },
+          "precision": {
+            "mean": 1.0,
+            "std": 0.0,
+            "min": 1.0,
+            "max": 1.0,
+            "n": 5
+          },
+          "recall": {
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 5
+          },
+          "damage_rate": {
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 5
+          },
+          "net_gain": {
+            "mean": 0,
+            "std": 0.0,
+            "min": 0,
+            "max": 0,
+            "n": 5
+          },
+          "tokens_prompt": {
+            "mean": 3108.8,
+            "std": 9.867117106835208,
+            "min": 3093,
+            "max": 3124,
+            "n": 5
+          },
+          "tokens_completion": {
+            "mean": 2416.8,
+            "std": 1166.4,
+            "min": 84,
+            "max": 3000,
+            "n": 5
+          },
+          "seconds": {
+            "mean": 0.08600000000000001,
+            "std": 0.152,
+            "min": 0.01,
+            "max": 0.39,
+            "n": 5
+          }
+        }
+      },
+      "mcnemar_repeat0": {
+        "review_vs_codegen_auto": {
+          "only_first_right": 0,
+          "only_second_right": 0,
+          "p": 1.0,
+          "p_holm": 1.0
+        }
+      }
+    },
+    "hospital": {
+      "systems": {
+        "noop": {
+          "f1": {
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 5
+          },
+          "precision": {
+            "mean": 1.0,
+            "std": 0.0,
+            "min": 1.0,
+            "max": 1.0,
+            "n": 5
+          },
+          "recall": {
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 5
+          },
+          "damage_rate": {
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 5
+          },
+          "net_gain": {
+            "mean": 0,
+            "std": 0.0,
+            "min": 0,
+            "max": 0,
+            "n": 5
+          },
+          "tokens_prompt": {
+            "mean": 0,
+            "std": 0.0,
+            "min": 0,
+            "max": 0,
+            "n": 5
+          },
+          "tokens_completion": {
+            "mean": 0,
+            "std": 0.0,
+            "min": 0,
+            "max": 0,
+            "n": 5
+          },
+          "seconds": {
+            "mean": 0.01,
+            "std": 0.0,
+            "min": 0.01,
+            "max": 0.01,
+            "n": 5
+          }
+        },
+        "codegen_auto": {
+          "f1": {
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 5
+          },
+          "precision": {
+            "mean": 1.0,
+            "std": 0.0,
+            "min": 1.0,
+            "max": 1.0,
+            "n": 5
+          },
+          "recall": {
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 5
+          },
+          "damage_rate": {
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 5
+          },
+          "net_gain": {
+            "mean": 0,
+            "std": 0.0,
+            "min": 0,
+            "max": 0,
+            "n": 5
+          },
+          "tokens_prompt": {
+            "mean": 2050,
+            "std": 0.0,
+            "min": 2050,
+            "max": 2050,
+            "n": 5
+          },
+          "tokens_completion": {
+            "mean": 3000,
+            "std": 0.0,
+            "min": 3000,
+            "max": 3000,
+            "n": 5
+          },
+          "seconds": {
+            "mean": 0.01,
+            "std": 0.0,
+            "min": 0.01,
+            "max": 0.01,
+            "n": 5
+          }
+        },
+        "codegen_contracts": {
+          "f1": {
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 5
+          },
+          "precision": {
+            "mean": 1.0,
+            "std": 0.0,
+            "min": 1.0,
+            "max": 1.0,
+            "n": 5
+          },
+          "recall": {
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 5
+          },
+          "damage_rate": {
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 5
+          },
+          "net_gain": {
+            "mean": 0,
+            "std": 0.0,
+            "min": 0,
+            "max": 0,
+            "n": 5
+          },
+          "tokens_prompt": {
+            "mean": 2050,
+            "std": 0.0,
+            "min": 2050,
+            "max": 2050,
+            "n": 5
+          },
+          "tokens_completion": {
+            "mean": 3000,
+            "std": 0.0,
+            "min": 3000,
+            "max": 3000,
+            "n": 5
+          },
+          "seconds": {
+            "mean": 0.01,
+            "std": 0.0,
+            "min": 0.01,
+            "max": 0.01,
+            "n": 5
+          }
+        },
+        "guard": {
+          "f1": {
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 5
+          },
+          "precision": {
+            "mean": 1.0,
+            "std": 0.0,
+            "min": 1.0,
+            "max": 1.0,
+            "n": 5
+          },
+          "recall": {
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 5
+          },
+          "damage_rate": {
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 5
+          },
+          "net_gain": {
+            "mean": 0,
+            "std": 0.0,
+            "min": 0,
+            "max": 0,
+            "n": 5
+          },
+          "tokens_prompt": {
+            "mean": 2050,
+            "std": 0.0,
+            "min": 2050,
+            "max": 2050,
+            "n": 5
+          },
+          "tokens_completion": {
+            "mean": 3000,
+            "std": 0.0,
+            "min": 3000,
+            "max": 3000,
+            "n": 5
+          },
+          "seconds": {
+            "mean": 0.01,
+            "std": 0.0,
+            "min": 0.01,
+            "max": 0.01,
+            "n": 5
+          }
+        },
+        "review": {
+          "f1": {
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 5
+          },
+          "precision": {
+            "mean": 1.0,
+            "std": 0.0,
+            "min": 1.0,
+            "max": 1.0,
+            "n": 5
+          },
+          "recall": {
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 5
+          },
+          "damage_rate": {
+            "mean": 0.0,
+            "std": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "n": 5
+          },
+          "net_gain": {
+            "mean": 0,
+            "std": 0.0,
+            "min": 0,
+            "max": 0,
+            "n": 5
+          },
+          "tokens_prompt": {
+            "mean": 2050,
+            "std": 0.0,
+            "min": 2050,
+            "max": 2050,
+            "n": 5
+          },
+          "tokens_completion": {
+            "mean": 3000,
+            "std": 0.0,
+            "min": 3000,
+            "max": 3000,
+            "n": 5
+          },
+          "seconds": {
+            "mean": 0.01,
+            "std": 0.0,
+            "min": 0.01,
+            "max": 0.01,
+            "n": 5
+          }
+        }
+      },
+      "mcnemar_repeat0": {
+        "review_vs_codegen_auto": {
+          "only_first_right": 0,
+          "only_second_right": 0,
+          "p": 1.0,
+          "p_holm": 1.0
+        }
+      }
+    }
+  }
+}

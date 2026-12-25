@@ -1,0 +1,29 @@
+{
+ "what": "clean cells changed by Gemini in the standard tables, labelled by two readers who are not authors",
+ "distinct_changes": 54,
+ "cases": 107,
+ "agreed": 40,
+ "kappa": 0.6187594553706505,
+ "disagreed_flight_dates": 11,
+ "final_cases": {
+  "all": {
+   "Better": 46,
+   "Same meaning": 16,
+   "Worse": 44,
+   "Not sure": 1
+  },
+  "hospital": {
+   "Better": 10
+  },
+  "beers": {
+   "Better": 36,
+   "Same meaning": 16,
+   "Worse": 3,
+   "Not sure": 1
+  },
+  "flights": {
+   "Worse": 41
+  }
+ },
+ "note": "Agreement and kappa use the first, separate labels. Changes 18 and 19 (alcohol content), first 'Not sure' for both readers, became 'Worse' after they checked published values."
+}

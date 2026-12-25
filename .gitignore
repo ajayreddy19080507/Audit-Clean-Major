@@ -1,0 +1,21 @@
+__pycache__/
+*.pyc
+.env
+*.key
+*.db
+*.sqlite
+*.sqlite3
+data/raw/*
+!data/raw/README.md
+results/llm_cache_mock/
+results/llm_mock/
+app/backend/data/
+app/backend/uploads/
+
+# paper text: keep private until the paper is published
+paper/*.docx
+paper/build_paper.py
+paper/build_revised_paper.py
+paper/SELF_REVIEW.md
+paper/TODO_BEFORE_SUBMISSION.md
+.pytest_cache/
